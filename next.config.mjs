@@ -1,8 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
+  serverExternalPackages: ["ffmpeg-static", "youtubei.js"],
   turbopack: {
     rules: {
       "*.css": {
